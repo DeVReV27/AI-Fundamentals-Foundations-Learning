@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Foundations & Frontiers</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Open Sans', sans-serif;
+            --brand-green: #104914;
+            --bg-canvas: #efeae3;
+        }
+        body { 
+            font-family: var(--font-body); 
+            background-color: var(--bg-canvas);
+        }
+        h1, h2, h3, h4, h5, h6 { 
+            font-family: var(--font-heading); 
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .text-brand {
+            color: var(--brand-green);
+        }
+        .bg-brand {
+            background-color: var(--brand-green);
+        }
+        .border-brand {
+            border-color: var(--brand-green);
+        }
+        .prose h1, .prose h2, .prose h3 {
+            font-family: var(--font-heading);
+            color: #0f172a;
+        }
+        .lesson-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .lesson-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 30px 60px -12px rgba(16, 73, 20, 0.15);
+        }
+        
+        /* High-quality gradients with subtle depth */
+        .mod-grad-1 { background: linear-gradient(135deg, #e0f2f1 0%, #b2dfdb 100%); }
+        .mod-grad-2 { background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); }
+        .mod-grad-3 { background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%); }
+        .mod-grad-4 { background: linear-gradient(135deg, #ffedd5 0%, #fed7aa 100%); }
+        .mod-grad-5 { background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%); }
+
+        .sidebar-active-line {
+            width: 4px;
+            height: 24px;
+            background-color: var(--brand-green);
+            border-radius: 99px;
+            position: absolute;
+            left: 0;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+</head>
+<body class="text-slate-900">
+    <div id="root"></div>
+</body>
+</html>
